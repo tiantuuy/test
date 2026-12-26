@@ -4,6 +4,7 @@ import requests
 URLS = [
     "https://zip.cm.edu.kg/all.txt",
     "https://countrymerge.pages.dev/all.txt",
+    "https://github.com/papapapapdelesia/Emilia/blob/main/Data/alive.txt",
 ]
 
 TARGET_COUNTRIES = {"JP", "US", "SG", "DE"}
