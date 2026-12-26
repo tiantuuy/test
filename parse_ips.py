@@ -4,7 +4,7 @@ from collections import Counter
 URLS = [
     "https://zip.cm.edu.kg/all.txt",
     "https://countrymerge.pages.dev/all.txt",
-    "https://github.com/papapapapdelesia/Emilia/blob/main/Data/alive.txt",
+    "https://raw.githubusercontent.com/papapapapdelesia/Emilia/main/Data/alive.txt",
 ]
 
 TARGET_COUNTRIES = {"JP", "US", "SG", "DE"}
