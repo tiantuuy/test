@@ -3,7 +3,6 @@ from collections import Counter
 
 URLS = [
     "https://zip.cm.edu.kg/all.txt",
-    "https://countrymerge.pages.dev/all.txt",
     "https://raw.githubusercontent.com/papapapapdelesia/Emilia/main/Data/alive.txt",
 ]
 
